@@ -1,7 +1,7 @@
 # Fraud Detection API — Optimised Pipeline
 
 This document records the full analytical process carried out to upgrade the baseline fraud
-detection pipeline to a senior-grade production ML system. The process follows a structured,
+detection pipeline to a production ML system. The process follows a structured,
 systematic approach to inventive problem-solving: starting from a definition of what the system
 should ideally deliver, moving through an honest assessment of what the baseline actually
 delivers, a rigorous function analysis of every component and its interactions, identification
